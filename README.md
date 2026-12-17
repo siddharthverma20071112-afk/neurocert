@@ -2,6 +2,8 @@
 
 Browser-based CEGIS workbench for synthesizing and verifying neural inductive invariants, barrier certificates, and safety supermartingales over 2D discrete-time and stochastic systems.
 
+**Live site:** https://neurocert-five.vercel.app/
+
 ## Overview
 
 NeuroCert pairs a `Float64Array` ReLU MLP trainer with a branch-and-bound verifier using outward-rounded Interval Bound Propagation (IBP). Each CEGIS round trains the candidate certificate on seeded domain/region samples plus counterexamples, partitions the state space with an adaptive quadtree, and feeds concrete violations or undecided cell midpoints back into the training buffer.
